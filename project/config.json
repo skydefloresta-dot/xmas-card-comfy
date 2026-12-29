@@ -1,0 +1,9 @@
+{
+ "host": "http://127.0.0.1:8188",
+ "title": "聖誕快樂",
+ "font": "GenSekiGothic-H.ttc",
+ "music": "",
+ "music_start": 0,
+ "music_bpm": 120,
+ "logo_dir": ""
+}
